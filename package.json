@@ -1,0 +1,19 @@
+{
+  "name": "ts-json-parser",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "ts-node src/test.ts",
+    "start": "ts-node src/main.ts",
+    "debug": "npm run build && node inspect dist/test.js",
+    "build": "tsc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
